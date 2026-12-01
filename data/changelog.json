@@ -168,5 +168,13 @@
     "name": "Conservativity of Ramsey's Theorem for pairs",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-01",
+    "type": "status-change",
+    "id": 6,
+    "name": "Is the universal triangle free graph pseudofinite?",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
