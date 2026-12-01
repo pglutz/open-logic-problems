@@ -160,5 +160,13 @@
     "name": "Kolmogorov-Loveland randomness vs Martin-Löf randomness",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-01",
+    "type": "status-change",
+    "id": 8,
+    "name": "Conservativity of Ramsey's Theorem for pairs",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
