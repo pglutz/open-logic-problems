@@ -152,5 +152,13 @@
     "name": "Borel Ruziewicz problem",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-01",
+    "type": "status-change",
+    "id": 7,
+    "name": "Kolmogorov-Loveland randomness vs Martin-Löf randomness",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
