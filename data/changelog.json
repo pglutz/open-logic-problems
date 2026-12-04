@@ -176,5 +176,13 @@
     "name": "Is the universal triangle free graph pseudofinite?",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-04",
+    "type": "status-change",
+    "id": 10,
+    "name": "Is every Polish group graphic?",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
