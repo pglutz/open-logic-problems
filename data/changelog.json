@@ -184,5 +184,13 @@
     "name": "Is every Polish group graphic?",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-08",
+    "type": "status-change",
+    "id": 16,
+    "name": "Axiom of Choice and bases for vector spaces over a specific field",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
