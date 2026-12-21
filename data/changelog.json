@@ -216,5 +216,13 @@
     "name": "Sacks's Conjecture on embedding partial orders in the Turing degrees",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "status-change",
+    "id": 24,
+    "name": "Is add(N) < add(UN) consistent?",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
