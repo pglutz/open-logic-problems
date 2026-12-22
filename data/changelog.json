@@ -232,5 +232,13 @@
     "name": "Essentially countable isomorphism relations of first order theories",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "status-change",
+    "id": 13,
+    "name": "Stable fields conjecture",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
