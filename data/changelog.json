@@ -240,5 +240,13 @@
     "name": "Stable fields conjecture",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "status-change",
+    "id": 9,
+    "name": "Borel boundedness of CBERs",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
