@@ -248,5 +248,13 @@
     "name": "Borel boundedness of CBERs",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "status-change",
+    "id": 3,
+    "name": "Is Fraïssé's Conjecture Provable in ATR₀?",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
